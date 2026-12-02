@@ -4,8 +4,20 @@
   },
   "outbounds": [
     {
-      "type": "anytls",
+      "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
+      "server": "116.48.34.227",
+      "server_port": 443,
+      "password": "6ddb6a68-d5f5-ca30-3943-cf0c9876d50c",
+      "tls": {
+        "enabled": true,
+        "server_name": "1749fd7b-tnlc00-u6l8xy-g43g.hk3.hyhuawei.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -13,18 +25,6 @@
         "enabled": true,
         "server_name": "images.ctfassets.net",
         "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
-      "server": "quick.634570.xyz",
-      "server_port": 34567,
-      "password": "alvin9999.com",
-      "tls": {
-        "enabled": true,
-        "server_name": "quick.634570.xyz",
-        "insecure": false
       }
     },
     {

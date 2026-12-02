@@ -4,73 +4,58 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
-  server: 172.64.88.98
+- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  server: 12.217.32.106
   port: 443
   udp: true
-  type: vless
-  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
-  tls: true
-  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  type: trojan
+  password: 5DBEA857D0AAD6AF2D056DC38500E67E
+  sni: a7x2a06a22.boredgamings.xyz
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
-    headers:
-      Host: 1v5vp5jsq611a5dsm.pages.dev
-- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe
-  server: 188.132.174.62
-  port: 42238
-  udp: true
-  type: vless
-  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
-  network: ws
-  ws-opts:
-    path: /websocket
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
-  server: quick.634570.xyz
-  port: 34567
-  udp: true
-  type: hysteria2
-  password: alvin9999.com
-  sni: quick.634570.xyz
-  skip-cert-verify: false
-- name: 🇨🇾 塞浦路斯 (Cyprus) 05 (家宽) - xiaohe
-  server: 94.183.234.245
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-    short-id: 7f1e29593aa94ad1
-  servername: www.bing.com
-  client-fingerprint: qq
-- name: 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
-  server: 8.209.80.17
+- name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
+  server: 47.254.170.95
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇰🇷 韩国 (South Korea) 07 (家宽) - xiaohe
+- name: 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
+  server: 8.211.38.164
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaohe
+  server: 211.233.33.228
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
+- name: 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaohe
   server: 49.254.204.133
   port: 1774
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 1234!@#$
+- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
+  server: 116.48.34.227
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 6ddb6a68-d5f5-ca30-3943-cf0c9876d50c
+  sni: 1749fd7b-tnlc00-u6l8xy-g43g.hk3.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe
+  server: a54ge.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: docs.microsoft.com
+  skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 08 (家宽) - xiaohe
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
@@ -79,31 +64,41 @@ proxies:
   password: 0324fbc29561
   sni: px.ads.linkedin.com
   skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 09 (家宽) - xiaohe
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
-  - 🇨🇾 塞浦路斯 (Cyprus) 05 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 07 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 08 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 09 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
-  - 🇨🇾 塞浦路斯 (Cyprus) 05 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 06 (移动家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 07 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 08 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 09 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

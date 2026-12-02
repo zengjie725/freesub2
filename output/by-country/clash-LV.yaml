@@ -13,25 +13,25 @@ proxies:
   password: hbtvgUz5uNYyB3Rf
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   server: 185.135.86.175
-  port: 9007
+  port: 9068
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
+  password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
   server: 185.135.86.175
-  port: 9094
+  port: 9082
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: rpgbNnU9rDDU4aWZ
+  password: 45xgMgm386pjWjTx
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
   server: 185.135.86.175
-  port: 9033
+  port: 9017
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: UTJA57ypk2XKQpnm
+  password: HAVAdE3nXhqA5nHp
 - name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
   server: 185.135.86.175
   port: 9086
@@ -48,12 +48,19 @@ proxies:
   password: Yg4MbdXFQ9HFFVY6
 - name: 🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe
   server: 185.135.86.175
-  port: 9082
+  port: 9007
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 45xgMgm386pjWjTx
+  password: kSPmvwdFzGMMW5pY
 - name: 🇱🇻 拉脱维亚 (Latvia) 08 - xiaohe
+  server: 185.135.86.175
+  port: 9094
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: rpgbNnU9rDDU4aWZ
+- name: 🇱🇻 拉脱维亚 (Latvia) 09 - xiaohe
   server: 195.123.213.28
   port: 443
   udp: true
@@ -65,6 +72,28 @@ proxies:
     public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
     short-id: 5c256336e3b673fa
   servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 (Latvia) 10 - xiaohe
+  server: 31.58.171.115
+  port: 443
+  udp: true
+  type: hysteria2
+  password: yRty8lNKfoHi9ASEcv9wWN52vchlUmi4DwhV3nLLk5E
+  sni: 31.58.171.115
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: u7O1AmeRcR_oogJzlY3HnVddMwdx-0oo
+- name: 🇱🇻 拉脱维亚 (Latvia) 11 - xiaohe
+  server: 45.38.143.210
+  port: 30584
+  udp: true
+  type: vless
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  tls: true
+  reality-opts:
+    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+    short-id: 67ece882d65d0f1a
+  servername: m.vk.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -79,6 +108,9 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 08 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 09 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 10 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -92,5 +124,8 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 08 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 09 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 10 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 11 - xiaohe
 rules:
 - MATCH,PROXIES
