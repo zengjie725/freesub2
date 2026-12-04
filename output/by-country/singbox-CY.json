@@ -5,26 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe",
-      "server": "188.225.44.208",
+      "tag": "🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe",
+      "server": "330310t.fi6.hopnode.icu",
       "server_port": 443,
-      "uuid": "774c9b17-929d-464a-bff6-08fa22cc5742",
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
       "tls": {
         "enabled": true,
-        "server_name": "origin.dgmasterai.org",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "330310t.fi6.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "yb8uj_f55e-2aAYi2AIq6n7aWIZlQftDt5V1UE4z1h0",
+          "short_id": "212ebc3cf1306194"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "rpc.v2.ObjectService"
       }
     },
     {
@@ -32,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe"
+        "🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe"
+        "🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

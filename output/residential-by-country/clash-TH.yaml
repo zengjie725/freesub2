@@ -13,6 +13,7 @@ proxies:
   tls: true
   servername: orc.a56.me
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /cdnws
