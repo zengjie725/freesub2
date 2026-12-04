@@ -5,23 +5,26 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇬🇪 格鲁吉亚 (Georgia) 01 - xiaohe",
-      "server": "185.104.192.15",
+      "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe",
+      "server": "188.225.44.208",
       "server_port": 443,
-      "uuid": "cc7e05d4-33de-4fc5-862b-391484e5ae28",
-      "flow": "xtls-rprx-vision",
+      "uuid": "774c9b17-929d-464a-bff6-08fa22cc5742",
       "tls": {
         "enabled": true,
-        "server_name": "6583f4t.ge2.h1clayd.shop",
+        "server_name": "origin.dgmasterai.org",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM",
-          "short_id": "83c407fc48bbc706"
+          "fingerprint": "safari"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "rpc.v2.ObjectService"
       }
     },
     {
@@ -29,14 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇪 格鲁吉亚 (Georgia) 01 - xiaohe"
+        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇪 格鲁吉亚 (Georgia) 01 - xiaohe"
+        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

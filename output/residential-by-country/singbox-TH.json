@@ -5,15 +5,20 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 01 - xiaohe",
-      "server": "108.138.26.63",
-      "server_port": 80,
-      "uuid": "05f53797-bd04-4006-8a78-41c071e67837",
+      "tag": "🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe",
+      "server": "188.114.97.1",
+      "server_port": 443,
+      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "tls": {
+        "enabled": true,
+        "server_name": "orc.a56.me",
+        "insecure": false
+      },
       "transport": {
         "type": "ws",
-        "path": "/tikvpn2/",
+        "path": "/cdnws",
         "headers": {
-          "Host": "d27g7kjkk3cw22.cloudfront.net"
+          "Host": "orc.a56.me"
         }
       }
     },
@@ -22,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
