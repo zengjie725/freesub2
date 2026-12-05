@@ -6,20 +6,20 @@
     {
       "type": "vless",
       "tag": "🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe",
-      "server": "330310t.fi6.hopnode.icu",
+      "server": "648bddt.fi6.hopnode.icu",
       "server_port": 443,
       "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
       "tls": {
         "enabled": true,
-        "server_name": "330310t.fi6.hopnode.icu",
+        "server_name": "648bddt.fi6.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "yb8uj_f55e-2aAYi2AIq6n7aWIZlQftDt5V1UE4z1h0",
-          "short_id": "212ebc3cf1306194"
+          "public_key": "rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY",
+          "short_id": "2ded94f2e874a146"
         }
       }
     },
