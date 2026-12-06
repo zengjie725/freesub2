@@ -11,7 +11,7 @@ proxies:
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  server: 37.221.76.116
+  server: 37.221.76.117
   port: 2092
   udp: true
   type: vless

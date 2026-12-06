@@ -5,25 +5,11 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
-  server: 153.76.190.31
-  port: 2083
-  udp: true
-  type: vless
-  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
-  tls: true
-  servername: speedtestmark.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: speedtestmark.com
-- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
   server: 187.52.45.179
   port: 34812
   udp: true
   type: vless
-  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
+  uuid: abf51bb0-d189-457f-b081-efc15a10a45d
   tls: true
   reality-opts:
     public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
@@ -33,6 +19,19 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7acacc2cc9d3
+- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

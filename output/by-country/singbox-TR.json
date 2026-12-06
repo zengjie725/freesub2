@@ -13,7 +13,7 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-      "server": "37.221.76.116",
+      "server": "37.221.76.117",
       "server_port": 2092,
       "uuid": "ca21222b-caf1-4418-b404-345ea713daa4",
       "flow": "xtls-rprx-vision",
