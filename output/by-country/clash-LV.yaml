@@ -13,25 +13,25 @@ proxies:
   password: 45xgMgm386pjWjTx
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   server: 185.135.86.175
-  port: 9033
+  port: 9068
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: UTJA57ypk2XKQpnm
+  password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
   server: 185.135.86.175
-  port: 9086
+  port: 9017
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
+  password: HAVAdE3nXhqA5nHp
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
   server: 185.135.86.175
-  port: 9007
+  port: 9094
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
+  password: rpgbNnU9rDDU4aWZ
 - name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
   server: 185.135.86.175
   port: 9034
@@ -41,25 +41,35 @@ proxies:
   password: Yg4MbdXFQ9HFFVY6
 - name: 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
   server: 185.135.86.175
-  port: 9068
+  port: 9086
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
+  password: 37Z4TFCYhfxcpc9Q
 - name: 🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe
-  server: 185.135.86.175
-  port: 9017
+  server: dl.plumstatic.com
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: HAVAdE3nXhqA5nHp
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: dl.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
 - name: 🇱🇻 拉脱维亚 (Latvia) 08 - xiaohe
-  server: 185.135.86.175
-  port: 9036
+  server: s3.plumstatic.com
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: hbtvgUz5uNYyB3Rf
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: s3.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
 - name: 🇱🇻 拉脱维亚 (Latvia) 09 - xiaohe
   server: 195.123.213.28
   port: 443
@@ -72,7 +82,7 @@ proxies:
     public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
     short-id: 5c256336e3b673fa
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
