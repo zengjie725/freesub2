@@ -15,7 +15,7 @@ proxies:
     public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 02 - xiaohe
   server: in.smrtai.top
   port: 443
@@ -27,8 +27,49 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇮🇳 印度 (India) 03 - xiaohe
+  server: 93.152.217.175
+  port: 443
+  udp: true
+  type: vless
+  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
+  tls: true
+  servername: insightfailover.ratethatrestaurant.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /media/ws/
+- name: 🇮🇳 印度 (India) 04 - xiaohe
+  server: insightfailover.ratethatrestaurant.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
+  tls: true
+  servername: insightfailover.ratethatrestaurant.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /media/ws/
+- name: 🇮🇳 印度 (India) 05 - xiaohe
+  server: wallweb-fae2.shipzo.tech
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6b08d5f8-26dc-4188-9367-08383530a4a2
+  tls: true
+  servername: wallweb-fae2.shipzo.tech
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-fae2.shipzo.tech
+- name: 🇮🇳 印度 (India) 06 - xiaohe
   server: img2.plumstatic.com
   port: 443
   udp: true
@@ -41,21 +82,20 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: 🇮🇳 印度 (India) 04 - xiaohe
-  server: 104.21.75.4
+- name: 🇮🇳 印度 (India) 07 - xiaohe
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
   port: 443
   udp: true
   type: vless
-  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
   tls: true
-  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
-    headers:
-      Host: rezblheru5ds.8cznx9eeukls.workers.dev
-- name: 🇮🇳 印度 (India) 05 - xiaohe
+    path: /c54a815e676d9acc
+- name: 🇮🇳 印度 (India) 08 - xiaohe
   server: 152.67.8.205
   port: 80
   udp: true
@@ -66,6 +106,17 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- name: 🇮🇳 印度 (India) 09 - xiaohe
+  server: 13.140.56.100
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
 proxy-groups:
 - name: PROXIES
   type: select
@@ -76,6 +127,10 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - xiaohe
   - 🇮🇳 印度 (India) 04 - xiaohe
   - 🇮🇳 印度 (India) 05 - xiaohe
+  - 🇮🇳 印度 (India) 06 - xiaohe
+  - 🇮🇳 印度 (India) 07 - xiaohe
+  - 🇮🇳 印度 (India) 08 - xiaohe
+  - 🇮🇳 印度 (India) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -86,5 +141,9 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - xiaohe
   - 🇮🇳 印度 (India) 04 - xiaohe
   - 🇮🇳 印度 (India) 05 - xiaohe
+  - 🇮🇳 印度 (India) 06 - xiaohe
+  - 🇮🇳 印度 (India) 07 - xiaohe
+  - 🇮🇳 印度 (India) 08 - xiaohe
+  - 🇮🇳 印度 (India) 09 - xiaohe
 rules:
 - MATCH,PROXIES

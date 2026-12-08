@@ -6,21 +6,20 @@
     {
       "type": "vless",
       "tag": "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
-      "server": "2.27.243.120",
+      "server": "139.100.213.31",
       "server_port": 443,
-      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
+      "uuid": "6f34a071-9a87-0082-b01a-4b5a5c95e552",
       "tls": {
         "enabled": true,
-        "server_name": "germanyhetz.onlineblog.ir",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "server_name": "shmyak-game.com",
+        "insecure": false
       },
       "transport": {
-        "type": "httpupgrade",
-        "path": "/"
+        "type": "ws",
+        "path": "/ws-d3dce97ffc67ffae781a6122",
+        "headers": {
+          "Host": "shmyak-game.com"
+        }
       }
     },
     {
