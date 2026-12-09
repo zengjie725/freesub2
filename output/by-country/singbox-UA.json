@@ -5,24 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇺 CU 01 - xiaohe",
-      "server": "104.21.26.207",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
+      "server": "87.76.164.4",
       "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "1pzep5e9up1s.b7zk1gewun8s.workers.dev",
-        "insecure": false,
+        "server_name": "lv-outgress.cdn.msemse.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/647c99716a54/loc-0",
-        "headers": {
-          "Host": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tkvZv6vOQHNQIhbPTf-RakrxeCoM0ZMFbje6aGbVohE",
+          "short_id": "f88163fb9c4da491"
         }
       }
     },
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇺 CU 01 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇺 CU 01 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
