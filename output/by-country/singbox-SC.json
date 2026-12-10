@@ -4,31 +4,32 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe",
-      "server": "45.145.56.45",
+      "server": "132.243.223.7",
       "server_port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U",
       "tls": {
         "enabled": true,
-        "server_name": "45.145.56.78",
+        "server_name": "fl.global-cdn.org",
         "insecure": false,
         "alpn": [
-          "http/1.1"
+          "h2"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "grpc"
+        "type": "grpc",
+        "service_name": "ajv"
       }
     },
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe",
-      "server": "196.196.149.4",
+      "server": "ec5a2bg.es2.hopnode.icu",
       "server_port": 443,
       "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "tls": {
@@ -52,22 +53,23 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe",
-      "server": "201.4.100.9",
+      "server": "45.145.56.45",
       "server_port": 443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "flow": "xtls-rprx-vision",
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
       "tls": {
         "enabled": true,
-        "server_name": "betmenvpn.store",
+        "server_name": "45.145.56.78",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
-          "short_id": "29ec2393169cc890"
+          "fingerprint": "edge"
         }
+      },
+      "transport": {
+        "type": "grpc"
       }
     },
     {
