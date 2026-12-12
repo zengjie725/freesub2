@@ -16,9 +16,9 @@ proxies:
     public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  server: leviko-de0840.shopingggg.ir
+  server: 45.145.56.45
   port: 443
   udp: true
   type: vless
@@ -26,6 +26,7 @@ proxies:
   tls: true
   servername: 45.145.56.78
   skip-cert-verify: false
+  client-fingerprint: edge
   network: grpc
   grpc-opts:
     grpc-service-name: ''
@@ -56,7 +57,7 @@ proxies:
     public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
     short-id: d5ecb7f638c7d229
   servername: 35752dr.es1.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

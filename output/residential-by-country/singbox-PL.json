@@ -4,26 +4,30 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
-      "server": "194.38.23.137",
-      "server_port": 51348,
-      "method": "chacha20-ietf-poly1305",
-      "password": "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
+      "type": "trojan",
+      "tag": "🇵🇱 波兰 (Poland) 01 (家宽) - xiaohe",
+      "server": "nownl.cishosts.org",
+      "server_port": 8443,
+      "password": "0v41fgEvvR4pCDBpV2-yhBHYh7BdMHKA",
+      "tls": {
+        "enabled": true,
+        "server_name": "nownl.cishosts.org",
+        "insecure": false
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe"
+        "🇵🇱 波兰 (Poland) 01 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe"
+        "🇵🇱 波兰 (Poland) 01 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

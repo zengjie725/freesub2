@@ -5,28 +5,87 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
-  server: 185.224.210.89
+  server: 168.113.128.68
+  port: 20107
+  udp: true
+  type: vless
+  uuid: 5f706982-432e-4f24-b2a9-0c25cd70a231
+  flow: xtls-rprx-vision
+  tls: true
+  servername: giantbarrel.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe
+  server: 38.180.207.237
   port: 443
   udp: true
   type: vless
-  uuid: 9f8eb995-e392-41e8-94c4-ba8d84c96030
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg
-    short-id: '31'
-  servername: google.com
+    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
+    short-id: c47eebaddf019503
+  servername: kz2.nfnpx.online
   client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe
+  server: kz-ru.luma-node.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 01df221c-7388-4c3c-b82f-3e885a00db7f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jwcL3BKPzpqMNh2NlzveL6eHztmlaOUDzZcLvbiI7U8
+    short-id: 019615fbd35ce7f5
+  servername: kz.luma-node.com
+  client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe
+  server: 155.212.145.107
+  port: 28565
+  udp: true
+  type: vless
+  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 93924LbE6cwVVF6kCIT1Z0hoKmWJu_0RmnKzQsTz_SM
+    short-id: f9f1d5f7fa9ce307
+  servername: kz.chick-team.ru
+  client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaohe
+  server: 3h-kazakhstan1.09vpn.com
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -6,12 +6,12 @@
     {
       "type": "vless",
       "tag": "🇿🇦 南非 (South Africa) 01 - xiaohe",
-      "server": "187.55.160.179",
+      "server": "187.55.160.3",
       "server_port": 443,
-      "uuid": "69177c5d-f933-483e-adae-9f5b42af7e99",
+      "uuid": "beba0174-8eaa-4061-b1db-ef1481a9b296",
       "tls": {
         "enabled": true,
-        "server_name": "alder-fen.cdn.cachefleet.com",
+        "server_name": "heron-glade.cdn.cachefleet.com",
         "insecure": false,
         "utls": {
           "enabled": true,
