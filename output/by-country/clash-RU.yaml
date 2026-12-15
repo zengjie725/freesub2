@@ -13,66 +13,61 @@ proxies:
   tls: true
   servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: xinnusvpn.duckdns.org
-  port: 8443
+  server: api.14887277.xyz
+  port: 443
   udp: true
   type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: xinnusvpn.duckdns.org
+  servername: bioton-trade.ru
   skip-cert-verify: false
-  client-fingerprint: random
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /wsnl
+    path: /session-ws
     headers:
-      Host: xinnusvpn.duckdns.org
+      Host: fade.api.14887277.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 185.178.208.167
+  server: 80.66.79.158
   port: 443
   udp: true
   type: vless
-  uuid: 56ec9c00-e986-0001-a896-2c0bd729f648
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
   tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: true
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: fdbbceee-3df4-0001-9ed9-31dfbc6500c7
-  tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+  servername: 90ac46t.msk1.safetunn.shop
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: 147.45.97.130
-  port: 2066
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 178.130.46.77
+  port: 443
   udp: true
   type: vless
-  uuid: 4bec3709-0954-4173-ae59-3dee6cb8b961
+  uuid: f4e6c89d-42e8-4a96-9a29-99645f97f755
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg
-    short-id: 1b2a3f
-  servername: google.com
+    public-key: 3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do
+    short-id: a0965d38b04e
+  servername: www.netlify.com
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  server: 104.171.135.229
+  port: 443
+  udp: true
+  type: vless
+  uuid: Fluffy_VPN-Oth8rOq3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
+  servername: absolute-disaster.org
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
