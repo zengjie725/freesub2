@@ -5,20 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
-  server: 172.67.131.125
-  port: 2083
+  server: 212.11.29.35
+  port: 1270
   udp: true
-  type: vless
-  uuid: f418674e-f518-4318-8ff9-e10000000046
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: smart-edge-424.arti98399-1905.workers.dev
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /sync
-    headers:
-      Host: smart-edge-424.arti98399-1905.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
