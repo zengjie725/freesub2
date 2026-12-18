@@ -25,8 +25,40 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe",
+      "server": "pqhinet.lajichang.xyz",
+      "server_port": 2053,
+      "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "bing.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 02 (移动家宽) - xiaohe",
+      "tag": "🇬🇧 英国 (United Kingdom) 05 (移动家宽) - xiaohe",
       "server": "46.202.82.139",
       "server_port": 8443,
       "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
@@ -46,65 +78,8 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 05 (家宽) - xiaohe",
-      "server": "guangzhou.ednovas.life",
-      "server_port": 22222,
-      "uuid": "eaaef743-5189-4ccb-bbe4-912a35cc5669",
-      "security": "auto"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 06 (移动家宽) - xiaohe",
-      "server": "tunel.new.admni.ir",
-      "server_port": 1122,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdQrwvuiIqPfzoG9nLJvY5LzQH_nIqfi"
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe",
-      "server": "61.228.115.2",
-      "server_port": 8443,
-      "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "v1-dy.ixigua.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "XCL389t6_Jiabw6hTUDYumXpL_pXlQyuFAb9STMBOnc",
-          "short_id": "ea132acc"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 08 (家宽) R64 - xiaohe",
+      "tag": "🇬🇧 英国 (United Kingdom) 06 (家宽) R64 - xiaohe",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -114,7 +89,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -129,13 +104,11 @@
       "outbounds": [
         "auto",
         "🇺🇸 美国 (United States) 01 (家宽) - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 02 (移动家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe",
-        "🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe",
-        "🇨🇳 CN 05 (家宽) - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 06 (移动家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 08 (家宽) R64 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe",
+        "🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe",
+        "🇬🇧 英国 (United Kingdom) 05 (移动家宽) - xiaohe",
+        "🇬🇧 英国 (United Kingdom) 06 (家宽) R64 - xiaohe"
       ]
     },
     {
@@ -143,13 +116,11 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇸 美国 (United States) 01 (家宽) - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 02 (移动家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe",
-        "🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe",
-        "🇨🇳 CN 05 (家宽) - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 06 (移动家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 08 (家宽) R64 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe",
+        "🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe",
+        "🇬🇧 英国 (United Kingdom) 05 (移动家宽) - xiaohe",
+        "🇬🇧 英国 (United Kingdom) 06 (家宽) R64 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

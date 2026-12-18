@@ -4,26 +4,30 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe",
-      "server": "tunel.new.admni.ir",
-      "server_port": 1122,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdQrwvuiIqPfzoG9nLJvY5LzQH_nIqfi"
+      "type": "trojan",
+      "tag": "🇲🇴 MO 01 - xiaohe",
+      "server": "gzcmtj.alibabaapi6.com",
+      "server_port": 33028,
+      "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "bing.com",
+        "insecure": true
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe"
+        "🇲🇴 MO 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe"
+        "🇲🇴 MO 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
