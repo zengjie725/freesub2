@@ -19,21 +19,14 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
 - name: 🇿🇦 南非 (South Africa) 03 - xiaohe
-  server: 217.217.207.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇿🇦 南非 (South Africa) 04 - xiaohe
   server: 217.217.207.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇿🇦 南非 (South Africa) 05 - xiaohe
-  server: 217.217.207.8
+- name: 🇿🇦 南非 (South Africa) 04 - xiaohe
+  server: 217.217.207.17
   port: 1270
   udp: true
   type: vmess
@@ -43,8 +36,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇿🇦 南非 (South Africa) 06 - xiaohe
-  server: 217.217.207.17
+- name: 🇿🇦 南非 (South Africa) 05 - xiaohe
+  server: 217.217.207.8
   port: 1270
   udp: true
   type: vmess
@@ -64,7 +57,6 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 03 - xiaohe
   - 🇿🇦 南非 (South Africa) 04 - xiaohe
   - 🇿🇦 南非 (South Africa) 05 - xiaohe
-  - 🇿🇦 南非 (South Africa) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -75,6 +67,5 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 03 - xiaohe
   - 🇿🇦 南非 (South Africa) 04 - xiaohe
   - 🇿🇦 南非 (South Africa) 05 - xiaohe
-  - 🇿🇦 南非 (South Africa) 06 - xiaohe
 rules:
 - MATCH,PROXIES
