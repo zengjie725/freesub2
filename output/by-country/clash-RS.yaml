@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇸 塞尔维亚 (Serbia) 01 - xiaohe
-  server: 87.86.210.7
+  server: leviko-rs5566.shopingggg.ir
   port: 52014
   udp: true
   type: vless
@@ -40,7 +40,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇷🇸 塞尔维亚 (Serbia) 04 - xiaohe
-  server: leviko-rs5566.shopingggg.ir
+  server: 87.86.210.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇸 塞尔维亚 (Serbia) 05 - xiaohe
+  server: 87.86.210.7
   port: 52014
   udp: true
   type: vless
@@ -51,7 +62,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,6 +72,7 @@ proxy-groups:
   - 🇷🇸 塞尔维亚 (Serbia) 02 - xiaohe
   - 🇷🇸 塞尔维亚 (Serbia) 03 - xiaohe
   - 🇷🇸 塞尔维亚 (Serbia) 04 - xiaohe
+  - 🇷🇸 塞尔维亚 (Serbia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -70,5 +82,6 @@ proxy-groups:
   - 🇷🇸 塞尔维亚 (Serbia) 02 - xiaohe
   - 🇷🇸 塞尔维亚 (Serbia) 03 - xiaohe
   - 🇷🇸 塞尔维亚 (Serbia) 04 - xiaohe
+  - 🇷🇸 塞尔维亚 (Serbia) 05 - xiaohe
 rules:
 - MATCH,PROXIES

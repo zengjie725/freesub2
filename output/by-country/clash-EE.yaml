@@ -19,19 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  server: 158.173.197.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
   server: 158.173.197.16
   port: 52014
   udp: true
@@ -44,7 +31,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 05 - xiaohe
+- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
   server: 158.173.197.6
   port: 11371
   udp: true
@@ -55,7 +42,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe
+- name: 🇪🇪 爱沙尼亚 (Estonia) 05 - xiaohe
   server: 158.173.197.15
   port: 11371
   udp: true
@@ -66,23 +53,34 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 07 - xiaohe
-  server: 109.120.155.155
-  port: 444
+- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe
+  server: 652d3et.ee5.h1clayd.shop
+  port: 443
   udp: true
   type: vless
-  uuid: 99ab6748-3d57-4562-9451-843c15960b9b
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  flow: xtls-rprx-vision
   tls: true
-  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-  skip-cert-verify: false
+  reality-opts:
+    public-key: O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk
+    short-id: 4d74686c4207cc92
+  servername: 652d3et.ee5.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇪🇪 爱沙尼亚 (Estonia) 07 - xiaohe
+  server: 158.173.197.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
 - name: 🇪🇪 爱沙尼亚 (Estonia) 08 - xiaohe
-  server: render.com
+  server: 104.19.229.21
   port: 2095
   udp: true
   type: vless
