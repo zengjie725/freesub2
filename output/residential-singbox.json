@@ -25,7 +25,44 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 03 (家宽) R64 - xiaohe",
+      "tag": "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
+      "server": "vi.amiranvip.sbs",
+      "server_port": 8880,
+      "uuid": "8110f4c1-9f71-464c-bb3e-8f573fdd82f0",
+      "tls": {
+        "enabled": true,
+        "server_name": "vi.amiranvip.sbs",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/app/v1/configuration",
+        "host": "vi.amiranvip.sbs"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe",
+      "server": "f01.fzvip1.com",
+      "server_port": 27120,
+      "password": "5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4",
+      "tls": {
+        "enabled": true,
+        "server_name": "f01.fzvip1.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - xiaohe",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -45,13 +82,24 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 06 (移动家宽) - xiaohe",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 03 (家宽) R64 - xiaohe"
+        "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe",
+        "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 06 (移动家宽) - xiaohe"
       ]
     },
     {
@@ -60,7 +108,10 @@
       "outbounds": [
         "🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 03 (家宽) R64 - xiaohe"
+        "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe",
+        "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 06 (移动家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
