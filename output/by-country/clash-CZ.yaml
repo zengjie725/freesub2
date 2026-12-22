@@ -42,6 +42,14 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇨🇿 捷克 (Czech) 05 - xiaohe
+  server: dad711b3142c029c8dafed1a.excloud.fun
+  port: 25002
+  udp: true
+  type: hysteria2
+  password: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+  sni: dad711b3142c029c8dafed1a.excloud.fun
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,6 +59,7 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 02 - xiaohe
   - 🇨🇿 捷克 (Czech) 03 - xiaohe
   - 🇨🇿 捷克 (Czech) 04 - xiaohe
+  - 🇨🇿 捷克 (Czech) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,5 +69,6 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 02 - xiaohe
   - 🇨🇿 捷克 (Czech) 03 - xiaohe
   - 🇨🇿 捷克 (Czech) 04 - xiaohe
+  - 🇨🇿 捷克 (Czech) 05 - xiaohe
 rules:
 - MATCH,PROXIES
