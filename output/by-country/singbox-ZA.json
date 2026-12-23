@@ -43,7 +43,7 @@
     {
       "type": "vmess",
       "tag": "🇿🇦 南非 (South Africa) 05 - xiaohe",
-      "server": "217.217.207.8",
+      "server": "217.217.207.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -67,21 +67,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇿🇦 南非 (South Africa) 07 - xiaohe",
-      "server": "217.217.207.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "trojan",
-      "tag": "🇿🇦 南非 (South Africa) 08 - xiaohe",
+      "tag": "🇿🇦 南非 (South Africa) 07 - xiaohe",
       "server": "152.175.12.244",
       "server_port": 55619,
       "password": "02bc16fa-86f3-4f12-8d83-132264bfd20d",
@@ -102,8 +89,7 @@
         "🇿🇦 南非 (South Africa) 04 - xiaohe",
         "🇿🇦 南非 (South Africa) 05 - xiaohe",
         "🇿🇦 南非 (South Africa) 06 - xiaohe",
-        "🇿🇦 南非 (South Africa) 07 - xiaohe",
-        "🇿🇦 南非 (South Africa) 08 - xiaohe"
+        "🇿🇦 南非 (South Africa) 07 - xiaohe"
       ]
     },
     {
@@ -116,8 +102,7 @@
         "🇿🇦 南非 (South Africa) 04 - xiaohe",
         "🇿🇦 南非 (South Africa) 05 - xiaohe",
         "🇿🇦 南非 (South Africa) 06 - xiaohe",
-        "🇿🇦 南非 (South Africa) 07 - xiaohe",
-        "🇿🇦 南非 (South Africa) 08 - xiaohe"
+        "🇿🇦 南非 (South Africa) 07 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
