@@ -30,7 +30,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇲🇩 摩尔多瓦 (Moldova) 04 - xiaohe
   server: 158.173.196.70
   port: 11371
@@ -43,7 +43,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe
-  server: 158.173.196.72
+  server: 158.173.196.81
   port: 1270
   udp: true
   type: vmess
@@ -64,32 +64,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇲🇩 摩尔多瓦 (Moldova) 07 - xiaohe
-  server: 158.173.196.80
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇲🇩 摩尔多瓦 (Moldova) 08 - xiaohe
-  server: 45.86.86.145
-  port: 7443
-  udp: true
-  type: vless
-  uuid: 1c34f8b9-7be0-49ed-a14d-c68ead03fd31
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ
-    short-id: 49ca80eadf19f50d
-  servername: pilot.shtora-vpn.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -101,8 +75,6 @@ proxy-groups:
   - 🇲🇩 摩尔多瓦 (Moldova) 04 - xiaohe
   - 🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe
   - 🇲🇩 摩尔多瓦 (Moldova) 06 - xiaohe
-  - 🇲🇩 摩尔多瓦 (Moldova) 07 - xiaohe
-  - 🇲🇩 摩尔多瓦 (Moldova) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -114,7 +86,5 @@ proxy-groups:
   - 🇲🇩 摩尔多瓦 (Moldova) 04 - xiaohe
   - 🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe
   - 🇲🇩 摩尔多瓦 (Moldova) 06 - xiaohe
-  - 🇲🇩 摩尔多瓦 (Moldova) 07 - xiaohe
-  - 🇲🇩 摩尔多瓦 (Moldova) 08 - xiaohe
 rules:
 - MATCH,PROXIES
