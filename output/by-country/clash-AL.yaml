@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇱 AL 01 - xiaohe
-  server: b4a5cag.al1.safetunn.shop
+  server: 164.5.225.85
   port: 443
   udp: true
   type: vless
