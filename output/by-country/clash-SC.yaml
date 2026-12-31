@@ -5,22 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  server: 104.18.79.242
-  port: 443
-  udp: true
-  type: vless
-  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
-  tls: true
-  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /11290579a72cdb4e
-    headers:
-      Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  server: 84.75.64.134
+  server: 196.196.149.4
   port: 443
   udp: true
   type: vless
@@ -38,13 +23,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
 rules:
 - MATCH,PROXIES
