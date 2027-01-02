@@ -18,19 +18,6 @@ proxies:
   servername: fastcdn.hoyoverse.com
   client-fingerprint: ios
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  server: 42.200.230.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
-    short-id: f3d8f175622f37
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
   server: 103.225.22.54
   port: 56780
   udp: true
@@ -43,6 +30,27 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
+- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
+  server: dog-hk.kunlun01dns.com
+  port: 21020
+  udp: true
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+  server: 42.200.230.114
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
+    short-id: f3d8f175622f37
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,6 +59,7 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -59,5 +68,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
